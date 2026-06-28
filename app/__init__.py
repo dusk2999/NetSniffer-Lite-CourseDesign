@@ -1,0 +1,2 @@
+"""NetSniffer Lite application package."""
+
