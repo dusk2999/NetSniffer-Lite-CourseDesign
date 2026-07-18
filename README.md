@@ -113,3 +113,11 @@ scripts/
 ## 项目边界
 
 NetSniffer Lite 是学习型轻量嗅探器，不完整替代 Wireshark。不实现 HTTPS 明文解密、端口扫描、漏洞扫描、LLM 分析、Web 前后端、复杂数据库、TCP 重组或文件恢复。
+
+## 开源协议
+
+项目自身代码采用 [GNU General Public License v2.0 only](LICENSE)（`GPL-2.0-only`），与直接依赖的 Scapy GPLv2 保持兼容。
+
+PySide6 社区版采用 LGPLv3/GPLv3，与 Scapy GPLv2-only 不能组成可再分发的统一二进制。因此仓库按源码形式提供；未经独立许可审查或 Qt 商业授权，请勿公开分发同时打包 PySide6 与 Scapy 的成品程序。
+
+完整依赖边界见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
